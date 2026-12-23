@@ -280,6 +280,20 @@
         "color": "#ee86a7"
     },
     {
+        "TrainDestination": "odpt.Station:Toei.Arakawa.OtsukaEkimae",
+        "name": "大塚駅前",
+        "Line": "都電荒川線",
+        "code": "SA-23",
+        "color": "#ee86a7"
+    },
+    {
+        "TrainDestination": "odpt.Station:Toei.Arakawa.MachiyaEkimae",
+        "name": "町屋駅前",
+        "Line": "都電荒川線",
+        "code": "SA-06",
+        "color": "#ee86a7"
+    },
+    {
         "TrainDestination": "odpt.Station:Toei.Shinjuku.Motoyawata",
         "name": "本八幡",
         "Line": "都営新宿線",
