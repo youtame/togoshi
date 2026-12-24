@@ -280,6 +280,13 @@
         "color": "#ee86a7"
     },
     {
+        "TrainDestination": "odpt.Station:Toei.Arakawa.OjiEkimae",
+        "name": "王子駅前",
+        "Line": "都電荒川線",
+        "code": "SA-16",
+        "color": "#ee86a7"
+    },
+    {
         "TrainDestination": "odpt.Station:Toei.Arakawa.OtsukaEkimae",
         "name": "大塚駅前",
         "Line": "都電荒川線",
